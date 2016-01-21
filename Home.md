@@ -9,6 +9,8 @@
   + Theoretically, I'm not sure that the simulation will converge on one equilibrium. In some cases it looks like there may be multiple states where the community will sit for a long period of time before switching to a different state. Might need to think about solving this mathematically.
 + If the simulation is not expected to converge, then how should we compare the effects of changing parameters?
   + Summarize aggregate behavior and variance of multiple simulation runs starting from same parameter set?
++ Should sites be chosen from a uniform or Gaussian distribution of environments?
+  + Niche optima currently chosen from uniform distribution.
 
 
 ## Resolved Questions
