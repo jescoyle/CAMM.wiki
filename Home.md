@@ -12,5 +12,9 @@
 + Should sites be chosen from a uniform or Gaussian distribution of environments?
   + Niche optima currently chosen from uniform distribution.
 
+## Research Questions  
+
++ Some communities appear more volatile. Which ones and why?
+
 
 ## Resolved Questions
