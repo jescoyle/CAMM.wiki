@@ -1,7 +1,8 @@
 # Wiki for CAMM Project
 
 ## Unresolved Questions
-
++ How to portray/account for variance between runs from the same initial metacommunity (between chains) and variance between runs from different metacommunities with the same parameter values (between runs)?
+  + Currently simulating 100 runs with 10 chains each for 1000 time steps.
 
 ## Research Questions  
 
