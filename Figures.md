@@ -1,8 +1,15 @@
 ### RUN 1
 A simulation of the effects of the strength of mutualism and the relative benefit of mutualism (mortality rate of unassociated mutualists). Simulations were repeated 100 times for each set of parameters (nruns=100) and 10 times for each initial metacommunity (nchains=10).  
 
-**Mean and 95th percentile intervals across all runs of cross-chain mean R2 from RDA**  
+**Mean and 95th percentile intervals of mean across chains R2 from RDA**  
 <a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9dVBhNnZXQkFVWHM/view?usp=sharing" target="_blank">Figure</a>
+
+**Mean and 95th percentile intervals of variance across chains in R2 from RDA**  
+<a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9ejJQcWRQM3FUeVk/view?usp=sharing" target="_blank">Figure</a>  
+
+**Mean and 95th percentile intervals of mean across chains in correlation between environment and Jaccard similarity**  
+<a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9RUdjR2pBekpNanc/view?usp=sharing" target="_blank">Figure</a>    
+
 
 
 ### testCONV2  
