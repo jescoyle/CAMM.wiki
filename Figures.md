@@ -1,8 +1,11 @@
 ### RUN 1
 A simulation of the effects of the strength of mutualism and the relative benefit of mutualism (mortality rate of unassociated mutualists). Simulations were repeated 100 times for each set of parameters (nruns=100) and 10 times for each initial metacommunity (nchains=10).  
 
-**Mean and 95th percentile intervals of mean across chains R2 from RDA**  
+**Effect of strength and relative benefit of mutualism: mean and 95th percentile intervals of mean across chains R2 from RDA**  
 <a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9dVBhNnZXQkFVWHM/view?usp=sharing" target="_blank">Figure</a>
+
+**Effect of relative benefit of mutualism for obligate mutulists: mean and 95th percentile intervals of mean across chains R2 from RDA**  
+<a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9bDBIZjFjbVFPdXM/view?usp=sharing" target="_blank">Figure</a>
 
 **Mean and 95th percentile intervals of variance across chains in R2 from RDA**  
 <a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9ejJQcWRQM3FUeVk/view?usp=sharing" target="_blank">Figure</a>  
@@ -15,6 +18,10 @@ A simulation of the effects of strength of mutualism and the direction of enviro
 
 **Effect of mutualism strength under different network topologies and type of environmental filtering: mean and 95th percentile intervals of mean across chain R2 from RDA**  
 <a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9UXNfR1NDa1pwek0/view?usp=sharing" target="_blank">Figure</a>
+
+**Effect of different network topologies and type of environmental filtering or obligate mutualists: mean and 95th percentile intervals of mean across chain R2 from RDA**  
+<a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9Z0hMNjY1OWJzbUE/view?usp=sharing" target="_blank">Figure</a>
+
 
 
 ### testCONV2  
