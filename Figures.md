@@ -10,6 +10,11 @@ A simulation of the effects of the strength of mutualism and the relative benefi
 **Mean and 95th percentile intervals of mean across chains in correlation between environment and Jaccard similarity**  
 <a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9RUdjR2pBekpNanc/view?usp=sharing" target="_blank">Figure</a>    
 
+### RUN 2  
+A simulation of the effects of strength of mutualism and the direction of environmental filtering. Multualists experienced environmental constaints on no environment axis on both environmental axes, or on the same (both on E2) or opposite axes (M1 ~ E2, M2 ~ E1). Simulations were repeated 100 times for each set of parameters (nruns=100) and 10 times for each initial metacommunity (nchains=10).  
+
+**Effect of mutualism strength under different network topologies and type of environmental filtering: mean and 95th percentile intervals of mean across chain R2 from RDA**  
+<a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9UXNfR1NDa1pwek0/view?usp=sharing" target="_blank">Figure</a>
 
 
 ### testCONV2  
