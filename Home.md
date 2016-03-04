@@ -1,6 +1,9 @@
 # Wiki for CAMM Project
 
 ## Unresolved Questions
++ Given an observed meta-community, how do we calculate the probability that it arose from different sets of parameters, based on simulation results?
+  + If summary statistics are independent...
+  + If summary statistics are not independent, we will need to account for their correlation structure...   
 + How to portray/account for variance between runs from the same initial metacommunity (between chains) and variance between runs from different metacommunities with the same parameter values (between runs)?
   + Currently simulating 100 runs with 10 chains each for 1000 time steps.
 
