@@ -19,11 +19,11 @@ A simulation of the effects of strength of mutualism and the direction of enviro
 **Effect of mutualism strength under different network topologies and type of environmental filtering: mean and 95th percentile intervals of mean across chain R2 from RDA**  
 <a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9UXNfR1NDa1pwek0/view?usp=sharing" target="_blank">Figure</a>
 
-**Effect of different network topologies and type of environmental filtering or obligate mutualists: mean and 95th percentile intervals of mean across chain R2 from RDA**  
+**Effect of different network topologies and type of environmental filtering on obligate mutualists: mean and 95th percentile intervals of mean across chain R2 from RDA**  
 <a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9Z0hMNjY1OWJzbUE/view?usp=sharing" target="_blank">Figure</a>  
 
 ### RUN 3  
-A simulation of the effect of environmental filtering strength and direction under different network topologies fro obligate mutualists. Strength of environmental filtering is controlled by altering the niche breadth parameter sigma for each mutualist. Simulations were repeated 100 times for each set of parameters (nruns=100) and 10 times for each initial metacommunity (nchains=10).  
+A simulation of the effect of environmental filtering strength and direction under different network topologies from obligate mutualists. Strength of environmental filtering is controlled by altering the niche breadth parameter sigma for each mutualist. Simulations were repeated 100 times for each set of parameters (nruns=100) and 10 times for each initial metacommunity (nchains=10).  
 
 **Effect of strength and type of environmental filtering under different network topologies: mean and 95th percentile intervals of mean across chain R2 from RDA**
 <a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9dXhQczNYSTlKYlU/view?usp=sharing target="_blank">Figure</a>  
@@ -32,9 +32,28 @@ A simulation of the effect of environmental filtering strength and direction und
 <a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9WFZIeklhbnJocW8/view?usp=sharing target="_blank">Figure</a>  
 
 **Effect of strength and type of environmental filtering under different network topologies: mean and 95th percentile intervals of mean across chain symbiont richness at a site**  
-<a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9bV90ZzRuNGFYTGM/view?usp=sharing target="_blank">Figure</a>  
+<a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9bV90ZzRuNGFYTGM/view?usp=sharing target="_blank">Figure</a>   
+
+**Effect of strength and type of environmental filtering under different network topologies: mean and 95th percentile intervals of mean across chain abundance at a site**  
+<a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9VklvMEtZQ0k5ZUk/view?usp=sharing target="_blank">Figure</a>  
+
+### RUN 4  
+Simulations were run for 8000 time steps and community statistics recorded at 1000, 2000, 4000, and 8000 time steps. 
+
+**Effect of different network topologies and type of environmental filtering on obligate mutualists: mean and 95th percentile intervals of mean across chain R2 from RDA**  
+<a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9R0NLVnNRY195Q0k/view?usp=sharing target="_blank">Figure</a>  
+
+**Effect of different network topologies and type of environmental filtering on obligate mutualists: mean and 95th percentile intervals of variance across chain R2 from RDA**  
+<a href="https://drive.google.com/file/d/0B1RJjv_LOzZ9OXlza2NLRW5TaXM/view?usp=sharing target="_blank">Figure</a>  
 
 
+
+
+
+
+
+
+***
 
 ### testCONV2  
 A simulation of 20 communities with 5 mutualist a and 2 mutualist b species in one-to-many topology.
