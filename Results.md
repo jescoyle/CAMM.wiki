@@ -1,4 +1,6 @@
 ### Strength of mutualism 
++ Effect of mutualism strength measured by changing the probability that hosts will establish when symbiont is not present. This is controlled by a parameter omega, where 1-omega is the probability that a host will establish (if present) even in the absence of its symbiont mutualist.  
++ For a given set of parameters, values of omega < 0.5 result in similar community dynamics. Community dynamics are not notably altered by the strength of mutualism until omega >= 0.9.
 
 ### Benefit of mutualism  
 
