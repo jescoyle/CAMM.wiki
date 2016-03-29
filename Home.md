@@ -9,6 +9,7 @@
 
 ## Research Questions  
 
++ Under stochastic assembly with no environmental limitation, are communities where multiple hosts share the same symbiont more likely to exhibit priority effects than communities without mutualism or where relationships are exclusive?
 + Some communities appear more volatile. Which ones and why?
 + Are patterns less distinct when using Gaussian distribution for niche optima? (I.e. assuming regional species pool is 
 
